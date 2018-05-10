@@ -12,7 +12,12 @@ In this webinar we will cover the life cycle of a digital service as it is devel
 
 ## Attendees
 
-tbd
+Mandy Chessell
+John Mertic
+Ernie Ostic
+Susan Malaika
+Greg Goldsmith
+Mike Schultz
 
 ## Meeting Notes and Actions
 
