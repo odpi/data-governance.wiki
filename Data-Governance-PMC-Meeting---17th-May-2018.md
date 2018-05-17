@@ -6,7 +6,13 @@ To discuss the outline compliance model for open metadata and governance.
 
 ## Attendees
 
-tbd
+Mandy Chessell
+John Mertic
+Greg Glodsmith
+Ernie Ostic
+Maryna Strelchuk
+Mike Schultz
+Nigel Jones
 
 ## Meeting Notes and Actions
 
