@@ -1,5 +1,5 @@
 ### Next Meeting
-**Thursday 17th May 2018 9:00am to 10:00am US Eastern**
+**Thursday 24th May 2018 9:00am to 10:00am US Eastern**
 
 [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting---24th-May-2018)
 [Meeting Link](https://zoom.us/j/523629111)
