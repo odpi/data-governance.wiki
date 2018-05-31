@@ -14,7 +14,7 @@ The principles set the tone of the operation of ODPi Calypso:
 * An individual's privileges and position is awarded through their contribution and engagement.
 
 These principles should be respected as the procedures used to manage the 
-ODPi Calypso project as it evolves and matures.
+ODPi Calypso project are evolved and matured.
 
 ## What does it mean to be part of the ODPi Calypso community?
 
