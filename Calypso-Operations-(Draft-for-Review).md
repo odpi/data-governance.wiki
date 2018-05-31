@@ -10,7 +10,7 @@ The principles set the tone of the operation of ODPi Calypso:
 
 * The activities of the project encourage open collaboration.  Through this open collaboration we aim to build a community of people who are contributing to the project.
 * The scope of the content is determined by the individuals who are actively contributing.
-* The resulting content is publicly available but protected by the Apache 2.0 license.
+* The resulting content is licensed under the Apache 2.0 license.
 * An individual's privileges and position is awarded through their contribution and engagement.
 
 These principles should be respected as the procedures used to manage the 
