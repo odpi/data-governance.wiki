@@ -32,7 +32,7 @@ A member may make contributions to the ODPi Calypso content by submitting a Git 
 
 ### ODPi Calypso project maintainers
 
-Maintainers are members of the ODPi Calypso community that have permission to change the ODPi Calypso content.  This may be content that they have created themselves, or has been provided by another member.
+Maintainers are members of the ODPi Calypso community that have permission to change the ODPi Calypso content.  This may be content that they have created themselves, or has been provided by another member.  Maintainers also have responsibility for helping other project members with their contributions and monitoring the email and slack channels to ensure issues are being address.
 
 The initial list of maintainers is drawn from the individuals that created the open metadata and governance content that seeded the project.  New maintainers are voted onto the maintainers list by the existing maintainers.  The individual sends a note requesting to be made a maintainer, listing their contributions to date to the maintainers distribution list.  The maintainers vote and if a majority agree then the requester is added to the maintainers list and given write access to our GitHub.
 
