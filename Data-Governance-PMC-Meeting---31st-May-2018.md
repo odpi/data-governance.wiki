@@ -14,7 +14,10 @@ This is the link to the draft which we will review in the call: https://github.c
 
 ## Attendees
 
-tbd
+Mandy Chessell
+John Mertic
+Zoe Braiterman
+Ernie Ostic
 
 ## Meeting Notes and Actions
 
