@@ -58,7 +58,8 @@ Irrespective of whether a meeting is face-to-face or a web conference, all meeti
 
 ## ODPi Calypso on Slack
 
-ODPi Calypso uses the [ODPi's Slack community](http://slack.odpi.org/) to provide an ongoing dialogue between members.  This creates a recorded discussion of design decisions and discussions that complement the project meetings.
+ODPi Calypso uses the [ODPi's Slack community](http://slack.odpi.org/) to provide an ongoing dialogue between members.  This creates a recorded discussion of design decisions and discussions that complement the project meetings.  This is
+the main slack channel for the ODPi Calypso project: https://odpi.slack.com/messages/CAZDMLTFF
 
 ## ODPi Calypso email
 
@@ -66,9 +67,9 @@ ODPi Calypso has a number of distribution lists used to advertise events and new
 
 ## ODPi Calypso content management tools
 
-The ODPi Calypso content is managed in GitHub under https://github.com/odpi/data-governance/calypso.  It may be developed using patches, branches from master, or forks/git pull requests.  Each change should have either a Jira or Git issue explaining why the change is being made.  The new or updated content should follow the ODPi Calypso developer guidelines.
+The ODPi Calypso content is managed in GitHub under https://github.com/odpi/calypso.  It may be developed using patches, branches from master, or forks/git pull requests.  Each change should have either a Jira or Git issue explaining why the change is being made.  The new or updated content should follow the ODPi Calypso developer guidelines.
 
-The [ODPi Jira system](https://jira.odpi.org/projects/DG) can be used to describe and manage large enhancements to ODPi Calypso since it has support for epics and user stories and tasks.  [Git issues](https://github.com/odpi/data-governance/issues) are adequate for tracking simple defect fixes.
+The [ODPi Jira system](https://jira.odpi.org/projects/CALYPSO) can be used to describe and manage large enhancements to ODPi Calypso since it has support for epics and user stories and tasks.  [Git issues](https://github.com/odpi/calypso/issues) are adequate for tracking simple defect fixes.
 
 ## ODPi Calypso project releases
 
