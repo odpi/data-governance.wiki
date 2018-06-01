@@ -18,7 +18,16 @@ Mandy Chessell
 John Mertic
 Zoe Braiterman
 Ernie Ostic
+Susan Malaika
+Nigel Jones
+Mike Schultz
 
 ## Meeting Notes and Actions
 
-tbd
+We reviewed and updated the proposed Calypso Operations page.  We also went through the proposed governance pages that John had created as a pull request in the new Git repository for Calypso:  https://github.com/odpi/calypso.
+
+We agreed to merge the 2 pieces of work and add to the Calypso Git Repo before the code is uploaded.
+
+Nigel asked if the Slack channel is the free version or is its history kept.  John confirmed it was the free version but they had a plugin to capture history.  John to confirm how we access that history.
+
+John also to confirm if there are any additional approvals required to bring the code into Git.
