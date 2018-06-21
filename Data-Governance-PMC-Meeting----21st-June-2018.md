@@ -15,6 +15,13 @@ Basis outline:
 
 
 ## Attendees
+Mandy Chessell
+David Radley
+Ernie Ostic
+Mike Schultz
+Maryna Strelchuk
+Ferd Scheepers
+Zoe Braiterman
 
 
 
