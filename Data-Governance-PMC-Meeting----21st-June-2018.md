@@ -10,7 +10,7 @@ Basis outline:
 * 11:30-13:00 Deep dive into the Egeria code
 * 13:00-14:00 Lunch
 * 14:00-15:30 Egeria roadmap and brainstorm meeting
-* 15:30-16:00 Summary, readout and summary
+* 15:30-16:00 Summary, readout and next steps
 * 16:00-17:30 Meet the experts social (beer, pizza, posters, demos, whiteboards)
 
 2) discuss the JDK we use in Egeria ... see https://jira.odpi.org/projects/EGERIA/issues/EGERIA-2
