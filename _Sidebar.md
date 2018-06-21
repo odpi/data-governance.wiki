@@ -1,10 +1,11 @@
 ### Next Meeting
-**Thursday 21st June 2018 9:00am to 10:00am US Eastern**
+**Thursday 28th June 2018 9:00am to 10:00am US Eastern**
 
-* [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting----21st-June-2018)
+* [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting---28th-June-2018)
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Previous meeting minutes:
+* [21st June 2018](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting----21st-June-2018)
 * [14th June 2018](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting---14th-June-2018)
 * [7th June 2018](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting---7th-June-2018)
 * [31st May 2018](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting---31st-May-2018)
