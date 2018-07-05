@@ -8,5 +8,12 @@ Review outline for next week's webinar
 * Explain the use of the privacy content pack and egeria APIs.
 
 ## Attendees
+Mandy Chessell
+Chris Replogle
+John Mertic
+David Radley
+Susan Malaika
+Kees
+Srikanth Venkat
 
 ## Meeting Notes and Actions
