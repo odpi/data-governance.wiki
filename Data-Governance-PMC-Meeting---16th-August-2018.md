@@ -29,3 +29,4 @@
   * Agenda outline - John on ODPi, Mike on Why metadata and Mandy on Egeria
 * Egeria logo is launched on 27th August
 * Suggestion from Susan Malaika - it would be great to make a code pattern around this work https://developer.ibm.com/code/patterns/.  The word pattern in code pattern is different from the word pattern in this conversation. the code pattern is a complete self-contained chunk of software (pieces of code, scripts, etc) so people can get started quickly ..... the code patterns are used by developer advocates and data scientists in meetups too.
+* Need to add to copyright notices to every file
