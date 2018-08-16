@@ -5,7 +5,7 @@
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Previous meeting minutes:
-* [9th August 2018](https://github.com/odpi/data-governance/wiki/https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting----9th-August-2018)
+* [9th August 2018](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting----9th-August-2018)
 * [2nd August 2018](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting----2nd-August-2018)
 * [19th July 2018](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting----19th-July-2018)
 * [12th July 2018](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting----12th-July-2018)
