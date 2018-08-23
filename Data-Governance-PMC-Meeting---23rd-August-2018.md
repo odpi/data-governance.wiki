@@ -1,4 +1,4 @@
-Data Governance PMC Meeting - 16th August 2018
+Data Governance PMC Meeting - 23rd August 2018
 
 # Attendees
 
