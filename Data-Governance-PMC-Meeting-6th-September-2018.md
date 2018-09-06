@@ -8,3 +8,10 @@
   * [Link to event](https://www.meetup.com/Big-Data-Developers-in-NYC/events/253974350/?isFromReg=true&fromJoin=253974350)
 
 ## Attendees
+
+* Mandy Chessell
+* Chris Replogle
+* David Radley
+* Maryna Strelchuk
+* Nigel Jones
+* Susan Malaika
