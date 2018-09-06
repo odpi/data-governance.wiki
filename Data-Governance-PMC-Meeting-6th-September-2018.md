@@ -15,3 +15,7 @@
 * Maryna Strelchuk
 * Nigel Jones
 * Susan Malaika
+* John Mertic
+* Mike Schultz
+
+
