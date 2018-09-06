@@ -24,4 +24,42 @@ Current engagement with metadata repository vendors:
 * IBM Watson Knownledge Catalog
 * SAS
 
+### Traditional Tool, Platform and Engine vendors
 
+This integration is through the various OMASs.  As we build out each OMAS ideally we need to build a
+community of vendors around its APIs and events.  The key OMASs are:
+
+* Asset Catalog
+* Asset Consumer
+* Connected Asset
+* Asset Owner
+* Data Platform
+* Data Engine
+* Governance Engine
+* Information View
+
+These vendors need to understand the roll and use of these OMASs.
+
+### Software Development, DevOps and IT Infrastructure tools
+
+These vendors integrate with the following OMASs - there is little to no development of these APIs at the moment.
+
+* Software Developer OMAS
+* DevOps OMAS
+* Data Infrastructure OMAS
+
+### Discovery analytics vendors
+
+Need the Open Metadata Discovery Framework (ODF), Discovery Engine OMAS and Discovery Server.
+
+### Data Governance Practitoners
+
+Egeria offers industry unique governance capability through its Governance Program and Digital Arcitecture OMAS.  In addition, the Data Security OMAS, Data Privacy OMAS, Asset Owner OMAS and Stewardship Action OMAS coupled with the Governance Action Framework (GAF) and stewardship server enables the operation of a complete governance program.  There are shadow implementations of these APIs.  We need to add a UI and Egeria metadata repository to the technology list and use the governance best practices to pull people into the community.
+
+### Enterprise adoptors
+
+These are the organizations that adopt the open metadata standards as their enterprise standards and push their vendors to adopt.  They need information on our vision, strategy and roadmap.  The value to their operation increases and the other adoptors grow.
+
+### Random developers looking for a cool project
+
+How do we attract these developers ?
