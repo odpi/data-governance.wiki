@@ -14,6 +14,7 @@ The information needed by a metadata repository vendor is as follows:
 * OMRS concepts such as cohort, metadata collection id, cohort registry, connector framework (OCF)
 * The open metadata types so they can build a mapping to the types in their repository.
 * The way the types are represented in Entity, Relationship and Classification objects used by the connectors.
+* What are the integration options/plugpoints.
 * Implementation notes for each type of connector.
 * Integration pattern choices and how to implement them.
 * Supporting the admin interface
@@ -24,7 +25,7 @@ Current engagement with metadata repository vendors:
 * IBM Watson Knownledge Catalog
 * SAS
 
-### Traditional Tool, Platform and Engine vendors
+### Traditional Data Tool, Platform and Engine vendors
 
 This integration is through the various OMASs.  As we build out each OMAS ideally we need to build a
 community of vendors around its APIs and events.  The key OMASs are:
@@ -35,10 +36,16 @@ community of vendors around its APIs and events.  The key OMASs are:
 * Asset Owner
 * Data Platform
 * Data Engine
+* Data Science
 * Governance Engine
 * Information View
 
 These vendors need to understand the roll and use of these OMASs.
+
+Current engagement with data tool vendors
+* Cognos
+* Microsoft BI
+* BigSQL
 
 ### Software Development, DevOps and IT Infrastructure tools
 
