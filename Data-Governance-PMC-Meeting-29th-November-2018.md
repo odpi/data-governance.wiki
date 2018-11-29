@@ -7,6 +7,7 @@
 * Chris Replogle
 * Susan Malaika
 * Ernie Ostic
+* David Radley
 
 ## Agenda
 * John requested info 
