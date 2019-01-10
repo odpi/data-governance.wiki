@@ -1,7 +1,7 @@
 ### Next Meeting
-**Thursday 6th December 2018 9:00am to 10:00am US Eastern**
+**Thursday 10th January 2019 9:00am to 10:00am US Eastern**
 
-* [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting-6th-December-2018)
+* [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting-10th-January-2019)
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Previous meeting minutes:
