@@ -23,18 +23,16 @@
   * Common situations for governance leaders:
       * May be new to role and/or organization.
       * Inherited a messy data landscape.
+      * Not sure where and how to begin.
       * Not a hands on technical person - more of an executive and/or strategy and/or
         enterprise architecture team.
-      * Not sure where and how to begin
-
-  * Egeria support for the Governance Leader is the [Governance Program OMAS](https://github.com/odpi/egeria/tree/master/open-metadata-implementation/access-services/governance-program)
-
-## Minutes and Actions
       * Not easy to install software locally.
 
-   Example -
+  * Egeria support for the Governance Leader is the [Governance Program OMAS](https://github.com/odpi/egeria/tree/master/open-metadata-implementation/access-services/governance-program).
+
+   * Examples -
       * [Why was Jules hired?](https://github.com/odpi/data-governance/tree/master/docs/coco-pharmaceuticals)
       * [What does Jules do?](https://github.com/odpi/data-governance/tree/master/docs/coco-pharmaceuticals/scenarios)
 
-  
+## Minutes and Actions
       
