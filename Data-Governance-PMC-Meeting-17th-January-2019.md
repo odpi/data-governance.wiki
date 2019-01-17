@@ -165,11 +165,6 @@ How do we bring Faith, Tessa, Stu and Callie into the ODPi Egeria community?
     * social media  
     * do we want to target specific industries?
 
-
-
-
-## Minutes and actions
-
 ----
 License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
 Copyright Contributors to the ODPi Egeria project.
