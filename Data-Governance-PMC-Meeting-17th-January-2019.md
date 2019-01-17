@@ -32,11 +32,11 @@ Faith Broker [empathy map](https://github.com/odpi/data-governance/blob/master/d
 
 Some thoughts on the next level of detail relating to their Subject Area role, using Faith as the example:
 
-###Think
+### Think
 * The systems that she deals with hold information with different names, difficult to know how data between systems relate
 * Domain experts have a vocabulary that they use in their heads; Faith thinks this vocabulary should be written down semantically so it can be used the drive the business. 
      
-###Feel
+### Feel
 * Frustrated that there is a lot of important data kept in spreadsheets, with column names that are made up by the spread sheet author or copied from a
  technical source like a database column name. So it is difficult to know what the data means, and data can only be used for the purpose it was authored for.
  Faith hopes that finding common meanings allows data authored for one purpose can be used to create clear communication between departments and for other purposes;
@@ -44,7 +44,7 @@ Some thoughts on the next level of detail relating to their Subject Area role, u
 * The data from the systems she needs to deals is technical and complicated; Faith is frustrated that she need to map this into her view of the business.  
 * She is scared that the work on glossaries might be viewed as slide ware and be ignored if the organisation culture is not receptive.
 
-###Behaves
+### Behaves
 * Attention to detail at the conceptual level. 
 * Checklists or utilities to ensure that attributes and objects are well described
 * communicates well the benefits of glossaries.
