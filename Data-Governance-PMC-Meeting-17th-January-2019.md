@@ -20,7 +20,7 @@ company around being data centric to get control of the governance, Faith takes 
 to understand the business, which leads to a restructure of the way that data is organised into [subject areas](https://github.com/odpi/data-governance/tree/master/docs/coco-pharmaceuticals/scenarios/defining-subject-areas).  
 
 
-Other domain experts in Coco Pharmceuticals include 
+Other domain experts in Coco Pharmaceuticals include 
 
 Callie Quartile [empathy map](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/personas/callie-quartile.md)
 
