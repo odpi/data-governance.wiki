@@ -15,7 +15,7 @@
 
 
 ## Review of the Subject Area expert as an Egeria consumer
-In the [Coco Pharmceuticals company](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/scenarios/README.md), a personna involved with creating Subject Area content is [Faith Broker](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/personas/faith-broker.md). As Jules (CDO) sets up the vision for the 
+In the [Coco Pharmaceuticals company](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/scenarios/README.md), a personna involved with creating Subject Area content is [Faith Broker](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/personas/faith-broker.md). As Jules (CDO) sets up the vision for the 
 company around being data centric to get control of the governance, Faith takes on the role of of privacy officer. Initial tasks that Faith is involved in is
 to understand the business, which leads to a restructure of the way that data is organised into [subject areas](https://github.com/odpi/data-governance/tree/master/docs/coco-pharmaceuticals/scenarios/defining-subject-areas).  
 
