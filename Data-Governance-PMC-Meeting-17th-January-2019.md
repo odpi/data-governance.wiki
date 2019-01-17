@@ -4,18 +4,48 @@
 # Data Governance / Egeria Weekly Meeting - 17th January 2019
 
 ## Attendees
-
+* Mandy Chessell
+* John Mertic
+* Chris Replogle
+* Ernie Ostic
+* Maarten Steen
+* David Radley
+* Martin Trolier
+* Suresh Channamallu
+* Maryna Strelchuk
+* Andrew Padilla
+* Susan Malaika
 
 ## Agenda
 * Updates from the team
 * Review of the Subject Area expert as an Egeria consumer
+* AOB
 
 ## Minutes and actions
 
+* Mandy been working on architecture/maturity model for rolling out a governance program.
+* John has been working on conformance and relaunch of marketing material.
+* Chris working in intergrating Egeria's repository interface into the SAS runtimes.
+* Ernie working with clients, IBM product teams and metadata bridge.
+* Maarten wanting to learn more about Egeria as in integration technology for e
+* Suresh looking are the infrastructure support Egeria
+* Micheal looking at designing an enterprise metadata capability
+* Andrew wanting to learn more about Egeria.
+* Ideas from the review of subject area expert as a consumer (see below)
+   * The subject area expect need support from senior leadership - can we help with justification.
+   * How can the organization consume glossary terms to increase the perceived value.
+   * How can the glossary be publicised.
+   * Metrics are a key way to raise the awareness of the glossary.   
+   * Reporting queries on the quality and quantity of terms.
+   * Which terms are in use in production.
+   * How many assets associated with assets.
+   * How would an information architect work with the subject area expert.
+   * The author, owner, status of the term.
+   * Compliance with ISO standards.
 
-
+----
 ## Review of the Subject Area expert as an Egeria consumer
-In the [Coco Pharmaceuticals company](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/scenarios/README.md), a personna involved with creating Subject Area content is [Faith Broker](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/personas/faith-broker.md). As Jules (CDO) sets up the vision for the 
+In the [Coco Pharmaceuticals company](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/scenarios/README.md), a persona involved with creating Subject Area content is [Faith Broker](https://github.com/odpi/data-governance/blob/master/docs/coco-pharmaceuticals/personas/faith-broker.md). As Jules (CDO) sets up the vision for the 
 company around being data centric to get control of the governance, Faith takes on the role of of privacy officer. Initial tasks that Faith is involved in is
 to understand the business, which leads to a restructure of the way that data is organised into [subject areas](https://github.com/odpi/data-governance/tree/master/docs/coco-pharmaceuticals/scenarios/defining-subject-areas).  
 
@@ -164,6 +194,11 @@ How do we bring Faith, Tessa, Stu and Callie into the ODPi Egeria community?
     * marketing - which channels are effective.
     * social media  
     * do we want to target specific industries?
+
+
+
+
+
 
 ----
 License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
