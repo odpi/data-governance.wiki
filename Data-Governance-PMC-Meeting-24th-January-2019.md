@@ -2,6 +2,14 @@
 
 ## Attendees
 
+    Mandy Chessell
+    Chris Replogle
+    Maarten Steen
+    David Radley
+    Michael Trolier
+    Suresh Channamallu
+    Susan Malaika
+
 
 ## Agenda
 * Latest news and activities
@@ -16,6 +24,8 @@
 * AOB
 
 ## Minutes and Actions
+* Egeria needs to make it clear what tools and technologies support the open metadata standards.
+
 
 ## Background Information
 These are the developer personas from the Coco Pharmaceuticals case study
