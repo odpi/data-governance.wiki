@@ -2,14 +2,15 @@
 
 ## Attendees
 
-    Mandy Chessell
-    Chris Replogle
-    Maarten Steen
-    David Radley
-    Michael Trolier
-    Suresh Channamallu
-    Susan Malaika
-
+* Mandy Chessell
+* Chris Replogle
+* Maarten Steen
+* David Radley
+* Michael Trolier
+* Suresh Channamallu
+* Susan Malaika
+* Maryna Strelchuk
+* Nigel Jones
 
 ## Agenda
 * Latest news and activities
@@ -24,6 +25,10 @@
 * AOB
 
 ## Minutes and Actions
+* News from the team
+  * Nigel Jones is working on automating deployments for the virtual data connector demo.
+  * David is organizing Egeria Swag to give away at IBM Think
+  * Susan is creating a blog to advertise relatesd sessions at IBM Think.
 * Egeria needs to make it clear what tools and technologies support the open metadata standards.
 * Basic tutorials to get going - download, build and run - written or video.
 * What is involved in getting other tools compatible - who do we go to?  Vendor? Third Party? Custom Build?
