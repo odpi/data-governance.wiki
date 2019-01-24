@@ -10,7 +10,7 @@
 * Ernie Ostic
 * Maarten Steen
 * David Radley
-* Martin Trolier
+* Michael Trolier
 * Suresh Channamallu
 * Maryna Strelchuk
 * Andrew Padilla
