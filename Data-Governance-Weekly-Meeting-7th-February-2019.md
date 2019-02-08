@@ -2,6 +2,15 @@
 
 ## Attendees
 
+* Mandy Chessell
+* David Radley
+* Ernis Ostic
+* Graham Wallis
+* Michael Trolier
+* Suresh Channamallu
+* Susan Malaika
+* Chris Replogle
+* Maryna Strelchuk
 
 ## Agenda
 
