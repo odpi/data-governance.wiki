@@ -6,7 +6,8 @@
 * Maarten Steen
 * David Radley
 * Graham Wallis
-* 
+* Ernie Ostic
+* Susan Malaika
 
 ## Agenda
 * Updates from the community
