@@ -1,13 +1,14 @@
 ### Next Meeting
 **Thursday 28th March 2019 9:00am to 10:00am US Eastern**
 
-* [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-28th-March-2019)
+* [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-11th-April-2019)
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Previous meeting minutes:
-[21st March 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-21st-March-2019)
-[28th February 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-28th-February-2019)
-[7th February 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-7th-February-2019)
+* [28th March 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-28th-March-2019)
+* [21st March 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-21st-March-2019)
+* [28th February 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-28th-February-2019)
+* [7th February 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-7th-February-2019)
 * [31st January 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-31st-January-2019)
 * [24th January 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting-24th-January-2019)
 * [17th January 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-PMC-Meeting-17th-January-2019)
