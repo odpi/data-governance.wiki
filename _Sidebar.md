@@ -1,10 +1,11 @@
 ### Next Meeting
-**Thursday 9th May 2019 9:00am to 10:00am US Eastern**
-* [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-9th-May-2019)
+**Thursday 23rd May 2019 9:00am to 10:00am US Eastern**
+* [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-23rd-May-2019)
 
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Previous meeting minutes:
+* [9th May 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-9th-May-2019)
 * [2nd May 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-2nd-May-2019)
 * [18th April 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-18th-April-2019)
 * [11th April 2019](https://github.com/odpi/data-governance/wiki/Data-Governance-Weekly-Meeting-11th-April-2019)
