@@ -3,7 +3,13 @@
 ## Attendees
 * Mandy Chessell
 * Graham Wallis
-* John Mertic
+* Chris Replogle
+* Maarten Steen
+* Michael Trolier
+* Nigel Jones
+* Suresh Channamallu
+* Susan Malaika
+* Maryna Stelchuk
 
 ## Agenda
 * Feedback from board meeting
@@ -11,6 +17,7 @@
     * https://opengovernance.odpi.org/
 * ODPi Egeria badges
 * Demo - Egeria Type Explorer - Graham Wallis
+* Update on San Diego
 
 ## Minutes and Actions
 
