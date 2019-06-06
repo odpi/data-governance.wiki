@@ -1,6 +1,14 @@
 # ODPi Egeria Weekly Meeting - 6th June 2019
 
 ## Attendees
+* Mandy Chessell
+* Ernie Ostic
+* Chris Replogle
+* Michael Trollier
+* Maryna Strelchuk
+* Suresh
+* David Radley
+* Nigel Jones
 
 
 ## Agenda
