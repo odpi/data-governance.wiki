@@ -1,5 +1,5 @@
 ### Next Meeting
-**Thursday 30th May 2019 9:00am to 10:00am US Eastern**
+**Thursday 6th June 2019 9:00am to 10:00am US Eastern**
 * [Meeting Agenda and Minutes](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-6th-June-2019)
 
 * [Meeting Link](https://zoom.us/j/523629111)
