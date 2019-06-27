@@ -9,6 +9,7 @@
 * Michael Trolier
 * Suresh
 * Susan Malaika
+* Chris Replogle
 
 ## Agenda
 * Provenance Types
