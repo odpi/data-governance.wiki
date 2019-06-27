@@ -15,3 +15,6 @@
 * Provenance Types
 
 ## Minutes and Actions
+* Add field in instance audit header for provenance history prior to entering the Egeria ecosystem
+* Document how deregistered external tools are identified (via classification in Software Server Capability)
+* Add API to allow an administrator to see the list of active home Ids in a cohort.
