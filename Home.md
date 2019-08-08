@@ -1,4 +1,4 @@
-# Welcome to the ODPi Egeria Project calls wiki!
+# Welcome to the ODPi Egeria Community calls wiki!
 
 This wiki is where the minutes of the Egeria project's weekly calls are kept.  The calls are every Thursday 9:00am to 10:00am US Eastern and they are open for everyone to join.
 
