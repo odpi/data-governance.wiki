@@ -19,9 +19,10 @@
 * OSS NA preview
 
 ## Meeting recording
-The audio transcript of your meeting recording is now available.
 
-These files are available to view, download, and edit on the recording detail page:
+https://zoom.us/recording/share/EpR0KPwhC4CYcX732gbCQvcFNXSEibWYaiFZ-QuVEvOwIumekTziMw 
+
+The audio transcript of the meeting recording is now available to view, download, and edit on the recording detail page:
 https://zoom.us/recording/detail?meeting_id=fnSSrafvTku3ltFYze5gyQ%3D%3D
 
 To share the recording with the integrated audio transcript:
