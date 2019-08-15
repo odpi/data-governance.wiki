@@ -1,6 +1,17 @@
 # ODPi Egeria Weekly Meeting - 15th August 2019
 
 ## Attendees
+* Mandy Chessell
+* Jing
+* John Mertic
+* Ernie Ostic
+* Chris Replogle
+* Graham Wallis
+* Maryna Strelchuk
+* Nigel Jones
+* Suresh Channamallu
+* Susan Malaika
+* David Radley
 
 ## Agenda
 * Lineage Visualization - Jing
@@ -8,7 +19,7 @@
 * OSS NA preview
 
 ## Actions and minutes
-
+* 
 
 ----
 Agenda for Community day next week
