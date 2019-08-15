@@ -18,8 +18,14 @@
 * Tex in Master
 * OSS NA preview
 
-## Actions and minutes
-* 
+## Meeting recording
+The audio transcript of your meeting recording is now available.
+
+These files are available to view, download, and edit on the recording detail page:
+https://zoom.us/recording/detail?meeting_id=fnSSrafvTku3ltFYze5gyQ%3D%3D
+
+To share the recording with the integrated audio transcript:
+https://zoom.us/recording/share/4-S6QBzFljQmcCNnxyQFGeQlX4LHDjBdR75IXj-P3_awIumekTziMw 
 
 ----
 Agenda for Community day next week
