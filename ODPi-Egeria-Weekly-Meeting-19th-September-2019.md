@@ -5,7 +5,7 @@
 ## Agenda
 * Recent activity
    * New notebooks
-   * Plan for a Webinar on the integraiton of Palisade and Egeria.
+   * Plan for a Webinar on the integration of Palisade and Egeria.
 * AOB
 
 ## Meeting Minutes
