@@ -2,6 +2,12 @@
 
 ## Attendees
 * Mandy Chessell
+* Ernie Ostic
+* Maarten Steen
+* Chris Grote
+* Graham Wallis
+* Nigel Jones
+* David Radley
 
 ## Agenda
 * Review of Notebooks
@@ -10,3 +16,4 @@
 * AOB
 
 ## Meeting minutes
+* Need to think about how to link the tutorial information together.
