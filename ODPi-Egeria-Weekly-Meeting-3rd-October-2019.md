@@ -39,3 +39,4 @@
     * Working with vendors to integrate into the ecosystem
     * Adopting Egeria in your organization
     * Secure data access for your data lake
+  * What about industry verticals?
