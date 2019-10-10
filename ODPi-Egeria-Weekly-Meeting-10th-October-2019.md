@@ -1,7 +1,13 @@
 # ODPi Egeria Weekly Meeting - 10th October 2019
 
 ## Attendees
-
+* Mandy Chessell
+* John Mertic
+* Chris Replogle
+* Ernie Ostic
+* Graham Wallis
+* Nigel Jones
+* David Radley
 
 ## Agenda
 * Review use cases for comms plan
