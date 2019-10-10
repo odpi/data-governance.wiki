@@ -1,6 +1,14 @@
 # ODPi Egeria Weekly Meeting - 3rd October 2019
 
 ## Attendees
+* Mandy Chessell
+* Nigel Jones
+* Susan Malaika
+* John Mertic
+* David Radley
+* Ernie Ostic
+* Maarten Steen
+* Chris Replogle
 
 
 ## Agenda
@@ -12,7 +20,38 @@
 * AOB
 
 ## Actions
-
+* These are the ideas from the attendees
+   * Need to consider what conferences and booth space we should pay for
+   * Can we have student projects - badges, projects, competitions, prizes
+   * Need a paper flyer for booths - pre-built so can download and print off
+      * In fact need multiple flyers on different topics to choose from
+   * Consider doing integration with different technologies to draw in the communities around these technologies
+      * Blockchain
+      * Kafka
+      * Avro
+      * Kubenetes
+   * It would be best to do these as joint development to deepen the relationship
+   * Provide specific precanned presentations
+   * On website have
+      * List of available speakers on Egeria for
+         * Universities
+         * Professional societies
+   * Regular webinars
+   * Downloadable media on GitHub
+   * Egeria documentary, book, cartoon
+   * Offer workshops to plan, design, implement an Egeria installation
+   * Short videos (20 min max)
+   * Adverts (30 secs)
+   * LF training - self-paced learning
+   * Getting started - for each persona
+   * Hosted environments to try Egeria
+   * LinkedIn/Discourse channels
+   * Create collaborations with regulators and auditors
+   * Join vendor partner communities
+   * Use cases
+      * Cultural transformation with Egeria
+      * Choosing my OMAS
+      * 
 
 ## Proposal
  * Develop a series of "campaigns"
