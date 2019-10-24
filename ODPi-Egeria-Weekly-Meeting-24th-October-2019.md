@@ -4,7 +4,7 @@
 
 
 ## Agenda
-* Review of release schedule https://egeria.odpi.org/release-notes/
+* Review of release schedule [https://egeria.odpi.org/release-notes/](https://egeria.odpi.org/release-notes/)
 * Conformance test suite
 * AOB
 
