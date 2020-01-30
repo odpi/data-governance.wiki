@@ -1,7 +1,16 @@
 # ODPi Egeria Weekly Meeting - 30th January 2020
 
 ## Attendees
-
+* Mandy Chessell
+* David Radley
+* Graham Wallis
+* Nigel Jones
+* Chris Replogle
+* Alex Plenty
+* Ernie Ostic
+* Moya Brannan
+* Lena Woolf
+* Billy Bittles
 
 ## Agenda
 * Emerging Egeria operations model
@@ -10,3 +19,4 @@
 * Any other business
 
 ## Actions and Notes
+* See [egeria-operations.drawio](https://github.com/odpi/egeria/blob/master/open-metadata-implementation/admin-services/docs/egeria-operations.drawio) for the diagrams Mandy showed today
