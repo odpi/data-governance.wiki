@@ -6,7 +6,7 @@
 
 ### What are the goals of Egeria?
 Egeria is a large project with many different activities
-adding content to the project.   This page provides an overview
+adding content to the project.   This description provides an overview
 of the aims of the project and a reflection of where we are today.
 
 Picture below shows the three layers of capability that
