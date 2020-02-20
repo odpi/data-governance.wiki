@@ -8,6 +8,7 @@
 * Jakub Moravec
 
 ## Agenda
+* Release status 1.4 and 1.5
 
 ### What are the goals of Egeria?
 Egeria is a large project with many different activities
