@@ -1,6 +1,11 @@
 # ODPi Egeria Weekly Meeting - 21st February 2020
 
 ## Attendees
+* Mandy Chessell
+* Chris Replogle
+* Graham Wallis
+* David Radley
+* Jakub Moravec
 
 ## Agenda
 
