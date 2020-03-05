@@ -1,6 +1,13 @@
 # ODPi Egeria Weekly Meeting - 5th March 2020
 
 ## Attendees
+* Mandy Chessell
+* Chris Replogle
+* John Mertic
+* Nigel Jones
+* Jakub Moravec
+* David Radley
+* Jonathan Hsieh
 
 ## Agenda
 * Update on Egeria Metadata Show - 23rd March
