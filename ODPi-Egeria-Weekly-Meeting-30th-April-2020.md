@@ -1,6 +1,14 @@
 # ODPi Egeria Weekly Meeting - 30th April 2020
 
 ## Attendees
+* Mandy Chessell
+* John Mertic
+* David Radley
+* Nigel Jones
+* Chris Replogle
+* Ernie Ostic
+* Jakub Moravec
+* Jonathan Hseih
 
 ## Agenda
 * Feedback from this month's webinar - "**building a data catalog**"
