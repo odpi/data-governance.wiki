@@ -18,3 +18,7 @@
 * Update from the semantic workgroup - David Radley
 
 ## Actions and notes
+* OSS NA is virtual conference.
+   * We have a session at 11:40 on Monday June 29th: [schedule](https://events.linuxfoundation.org/open-source-summit-north-america/program/schedule/)
+   * [Event platform blog](https://www.linuxfoundation.org/blog/2020/04/virtual-event-suggestions-for-open-source-communities/)
+   * LF has offered a 90 min session for us.
