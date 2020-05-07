@@ -9,6 +9,7 @@
 * Graham Wallis
 * David Radley
 * Nigel Jones
+* Jonathan Hsieh
 
 ## Agenda
 * IBM Think feedback
