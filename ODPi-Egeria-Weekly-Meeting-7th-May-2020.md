@@ -8,7 +8,7 @@
 * Dominic Messenger
 * Graham Wallis
 * David Radley
-*
+* Nigel Jones
 
 ## Agenda
 * IBM Think feedback
