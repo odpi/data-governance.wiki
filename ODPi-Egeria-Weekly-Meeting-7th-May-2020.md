@@ -25,3 +25,4 @@
 * AOB
 
 ## Actions and notes
+* [https://www.linuxfoundation.org/blog/2020/04/virtual-event-suggestions-for-open-source-communities](https://www.linuxfoundation.org/blog/2020/04/virtual-event-suggestions-for-open-source-communities)
