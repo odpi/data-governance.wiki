@@ -7,6 +7,7 @@
 * David Radley
 * Graham Wallis
 * Jonathan Hsieh
+* Ernie Ostic
 
 ## Adenda
 * Review agenda for 3 day Dojo
