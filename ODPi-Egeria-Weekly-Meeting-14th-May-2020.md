@@ -9,7 +9,7 @@
 * Jonathan Hsieh
 * Ernie Ostic
 
-## Adenda
+## Agenda
 * Review agenda for 3 day Dojo
    * Education for individuals who want to consume and/or contribute to Egeria
    * Hands on practical - using your own machine
