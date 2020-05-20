@@ -11,7 +11,7 @@
        - to test the material, the Egeria community is running a 3 day live event to guide attendees
          through the content.
        - This is the link to register to attend the live event: [https://www.eventbrite.com/e/egeria-dojo-live-tickets-105972970006](https://www.eventbrite.com/e/egeria-dojo-live-tickets-105972970006)
-
+* Registration for next Webinar [https://zoom.us/webinar/register/WN_pjWHqwW5TeCbnqpRzxZJ8A](https://zoom.us/webinar/register/WN_pjWHqwW5TeCbnqpRzxZJ8A)
 * Update on Data Platform OMAS/Proxy
 
 
