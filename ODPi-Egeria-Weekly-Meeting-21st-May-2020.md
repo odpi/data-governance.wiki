@@ -1,6 +1,14 @@
 # ODPi Egeria Weekly Meeting - 21st May 2020
 
 ## Attendees
+* Mandy Chessell
+* Alex Plenty
+* Brian Gillikin
+* Chris Replogle
+* David Radley
+* Jonathan Hsieh
+* Nigel Jones
+* Ernie Ostic
 
 ## Agenda
 * Update on Egeria Dojo
