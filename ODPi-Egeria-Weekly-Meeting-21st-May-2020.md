@@ -12,6 +12,8 @@
          through the content.
        - This is the link to register to attend the live event: [https://www.eventbrite.com/e/egeria-dojo-live-tickets-105972970006](https://www.eventbrite.com/e/egeria-dojo-live-tickets-105972970006)
 * Registration for next Webinar [https://zoom.us/webinar/register/WN_pjWHqwW5TeCbnqpRzxZJ8A](https://zoom.us/webinar/register/WN_pjWHqwW5TeCbnqpRzxZJ8A)
+* Egeria's second birthday - 12th June 2020
+   * How shall we celebrate?
 * Update on Data Platform OMAS/Proxy
 
 
