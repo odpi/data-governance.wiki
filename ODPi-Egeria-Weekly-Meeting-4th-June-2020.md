@@ -7,10 +7,12 @@
 * Update for release 2.0
    * Current code in master
    * Planned state for end of release
-* Update on this weeks webinar
-   * [Presentation](https://github.com/odpi/data-governance/tree/master/webinars/june-2020)
 * Update on last weeks dojo
    * [Dojo Link](https://egeria.odpi.org/open-metadata-resources/open-metadata-tutorials/egeria-dojo/)
    * [Presentations](https://github.com/odpi/data-governance/tree/master/workshops/may-2020)
+   * [Blog post about event](https://community.ibm.com/community/user/datascience/blogs/susan-malaika/2020/05/28/odpi-egeria-dojo-live-become-an-open-sourc-contrib)
+* Update on this weeks webinar
+   * [Presentation](https://github.com/odpi/data-governance/tree/master/webinars/june-2020)
+* Next months webinar - 12th July - All about graphs
 
 ## Actions and notes
