@@ -1,7 +1,14 @@
 # ODPi Egeria Weekly Meeting - 4th June 2020
 
 ## Attendees
-
+* Mandy Chessell
+* John Mertic
+* Alex Plenty
+* Chris Replogle
+* David Radley
+* Ernie Ostic
+* Maryna Strelchuk
+* Nigel Jones
 
 ## Agenda
 * Update for release 2.0
@@ -14,5 +21,7 @@
 * Update on this weeks webinar
    * [Presentation](https://github.com/odpi/data-governance/tree/master/webinars/june-2020)
 * Next months webinar - 12th July - All about graphs
+* Reference Copy Advice
+   * How should they be stored?
 
 ## Actions and notes
