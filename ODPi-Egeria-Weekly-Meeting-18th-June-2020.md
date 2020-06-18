@@ -6,6 +6,6 @@
 * Security update
 * OSS NA update
     * [Egeria](https://sched.co/c3RU)
-    * [ODPi]()https://sched.co/cSMy)
+    * [ODPi](https://sched.co/cSMy)
 
 ## Actions/notes
