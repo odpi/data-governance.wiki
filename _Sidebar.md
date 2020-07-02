@@ -4,7 +4,7 @@
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Previous meeting minutes:
-* [25th June 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-25th-June-2020
+* [25th June 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-25th-June-2020)
 * [18th June 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-18th-June-2020)
 * [11th June 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-11th-June-2020)
 * [4th June 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-4th-June-2020)
