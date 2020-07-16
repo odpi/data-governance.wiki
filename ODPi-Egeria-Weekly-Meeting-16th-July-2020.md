@@ -94,7 +94,7 @@ Classification used to provide deeper definition of an element
 Classification used to reduce number of retrieval requests for complex object
 * TypeEmbeddedAttribute
 
-### Useful to be local only
+### Useful to be local-cohort only
 
 * GovernanceProject
 * GlossaryProject
