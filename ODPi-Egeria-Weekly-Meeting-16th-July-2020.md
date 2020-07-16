@@ -1,6 +1,11 @@
 # ODPi Egeria Weekly Meeting - 16th July 2020
 
 ## Attendees
+* Mandy Chessell
+* Chris Replogle
+* David Radley
+* Alex Plenty
+* Nigel Jones
 
 ## Agenda
 * Further thoughts on metadata provenance
