@@ -1,9 +1,10 @@
 ### Next Meeting
-**Thursday 23rd July 2020 9:00am to 10:00am US Eastern**
-* [23rd July 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-23rd-July-2020)
+**Thursday 30th July 2020 9:00am to 10:00am US Eastern**
+* [30th July 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-30th-July-2020)
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Previous meeting minutes:
+* [23rd July 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-23rd-July-2020)
 * [16th July 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-16th-July-2020)
 * [9th July 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-9th-July-2020)
 * [2nd July 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-2nd-July-2020)
