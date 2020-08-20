@@ -3,7 +3,7 @@
 ## Attendees
 
 ## Agenda
-* Review latest progress on Dino - UI for exploring the operaitonal Egeria enviornment.
+* Review latest progress on Dino - UI for exploring the operational Egeria enviornment.
 
 ## AOB
 * Latest Webinar "All about Graphs" is available on YouTube: https://www.youtube.com/watch?v=dgeOAJF6jq8
