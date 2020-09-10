@@ -1,7 +1,12 @@
 # ODPi Egeria Weekly Meeting - 10th September 2020
 
 ## Attendees
-
+* Mandy Chessell
+* Chris Replogle
+* Maryna Strelchuk
+* David Radley
+* Nigel Jones
+* Billy Bittles
 
 ## Agenda
 * Further refinement of Egeria TSC proposal (see below)
