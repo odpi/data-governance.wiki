@@ -17,16 +17,17 @@
 # Outline of a Technical Steering Committee for Egeria
 
 ### Goal
-To build a sustainable community of contributors and consumers for Egeria *that focuses on smooth adoption whilst delivering valuable, innovative function*.
+To build a sustainable, inclusive and diverse community of contributors and consumers for Egeria that focuses on smooth adoption whilst delivering valuable, innovative function.
 
 ### Proposed responsibilities
 
-* **Release planning** - maintain the roadmap based on known activity by the Egeria community
+* **Release planning** - maintain the roadmap based on known activity by the Egeria community.
 * **Project health** - review community status [dashboard](https://lfanalytics.io/projects/odpi%2Fegeria/dashboard) and take action to strengthen the community.
 * **Project quality** - review documentation and testing levels
 * **Communication and events** - organize content for blogs, social media etc as well as organize monthly webinars
 * **Governance processes**
-    * maintain the governance documents
+    * leading the discussion and maintenance of the governance documents
+        * [Code of Conduct](https://github.com/odpi/specs/wiki/ODPi-Code-of-Conduct)        
         * [Operations Guide](https://egeria.odpi.org/Egeria-Operations.html)
         * [Community Guide](https://egeria.odpi.org/Community-Guide.html)
         * [Contributor Resources](https://egeria.odpi.org/developer-resources/)
