@@ -12,7 +12,7 @@
 # Outline of a Technical Steering Committee for Egeria
 
 ### Goal
-To build a sustainable community of contributors and consumers for Egeria *that focuses on easy adoption whilst delivering valuable, innovative function*.
+To build a sustainable community of contributors and consumers for Egeria *that focuses on smooth adoption whilst delivering valuable, innovative function*.
 
 ### Proposed responsibilities
 
@@ -39,7 +39,8 @@ The roles identify individuals responsible for tracking and maintaining document
 * **Events leader** - manages the event calendar - webinars, conference attendance etc
 * **Community leader** - reports on state of the community, manages weekly community call agenda
 * **Innovation leader** - looks at work and identifies innovative practives and features that we should celebrate
-* **Architecture leader** - maintains the architecture principles, provides education and ensures component owners are maintining design documentation.
+* **Architecture leader** - maintains the architecture principles, provides education and ensures component owners are maintaining design documentation.
+* **Adoption Leader** - focuses on ensuring the documentation and content of Egeria supports the understanding, architecture and deployment 
 
 ### Proposed activities
         
