@@ -9,10 +9,14 @@
 * Lena Woolf
 * Ljupcho Palashevski
 * Raluca Popa
+* Alex Plenty
+* Jakub Moravec
+* John Mertic
 
 
 ## Agenda
 * Review of the lineage capture mechanisms - Maryna Strelchuk and Raluca Popa
 * AOB
+  * No meeting next week.
 
 ## Notes and Actions
