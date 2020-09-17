@@ -4,7 +4,7 @@
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Previous meeting minutes:
-* **24th September 2002** - no meeting
+* **24th September 2020** - no meeting
 * [17th September 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-17th-September-2020)
 * [10th September 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-10th-September-2020)
 * [3rd September 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-3rd-September-2020)
