@@ -4,6 +4,6 @@
 
 
 ## Agenda
-
+* New Dino function
 
 ## Notes and actions
