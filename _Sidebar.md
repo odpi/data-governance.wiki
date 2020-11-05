@@ -1,12 +1,14 @@
 ### Next Meeting
-**Thursday 8th October 2020 9:00am to 10:00am US Eastern**
-* [29th October 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-29th-October-2020)
+**Thursday 5th November 2020 9:00am to 10:00am US Eastern**
+* [5th November 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-5th-November-2020)
 * [Meeting Link](https://zoom.us/j/523629111)
 
 ### Future Meetings
-* [5th November 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-5th-November-2020)
+* [12th November 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-12th-November-2020)
+* [19th November 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-19th-November-2020)
 
 ### Previous meeting minutes:
+* [29th October 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-29th-October-2020)
 * [15th October 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-15th-October-2020)
 * [22nd October 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-22nd-October-2020)
 * [8th October 2020](https://github.com/odpi/data-governance/wiki/ODPi-Egeria-Weekly-Meeting-8th-October-2020)
