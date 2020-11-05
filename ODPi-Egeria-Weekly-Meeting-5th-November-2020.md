@@ -27,7 +27,7 @@
  * Innovation leader - looks at work and identifies innovative practices and features that we should celebrate
      * Graham Wallis
  * Adoption leader - focuses on ensuring the documentation and content of Egeria supports the understanding, architecture and deployment
-      * Leader - Maryna Strelchuk / Nigel
+      * Leader - Maryna Strelchuk / Nigel / Chris
  * Front End (UI) leader - focuses on coordinating the different UI efforts to make use of shared components and approaches
      * Cezar Sirbu
 
